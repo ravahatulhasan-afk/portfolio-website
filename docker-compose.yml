@@ -1,0 +1,10 @@
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ravaha-portfolio:latest
+    container_name: ravaha-portfolio-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped

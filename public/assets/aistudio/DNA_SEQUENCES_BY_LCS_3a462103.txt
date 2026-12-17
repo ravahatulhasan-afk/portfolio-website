@@ -1,0 +1,85 @@
+// DNA SEQUENCES BY LCS
+
+// Function DNA Validate:--
+function isDNAvalid(sequence) 
+{
+return /^[ATGCatgc]+$/.test(sequence);
+}
+
+// Function LCS:--
+function lCS(seq1, seq2) 
+{
+const len1 = seq1.length;
+const len2 = seq2.length;
+
+// DP table:--
+const dp = Array.from(
+{ length: len1 + 1 },
+() => Array(len2 + 1).fill(0)
+);
+
+// LCS table:--
+for (let i = 1; i <= len1; i++) 
+    {
+for (let j = 1; j <= len2; j++) 
+    {
+if (seq1[i - 1] === seq2[j - 1]) 
+    {
+dp[i][j] = dp[i - 1][j - 1] + 1;
+} 
+else {
+dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
+}
+}
+}
+
+// LCS Reconstruct:--
+
+let lcs = " ";
+let i = len1;
+let j = len2;
+
+while (i > 0 && j > 0) {
+if (seq1[i - 1] === seq2[j - 1]) 
+    {
+lcs = seq1[i - 1] + lcs;
+i--;
+j--;
+} 
+else if (dp[i - 1][j] > dp[i][j - 1]) 
+    {
+i--;
+} 
+else {
+j--;
+}
+}
+
+return lcs;
+}
+
+// Input and validation:--
+const dna1 = "AAGGTTCCAAGGTTCCGbGC";
+const dna2 = "AAGGTTCCAAGGTTCCTvAC";
+
+if (!isDNAvalid(dna1) || !isDNAvalid(dna2)) {
+console.log("Problem occured: characters allowed = (A, T, G, C)");
+} 
+else {
+const result = lCS(dna1, dna2);
+const lcsLength = result.length;
+const PercentageOfsimilarity =
+((lcsLength / Math.max(dna1.length, dna2.length)) * 100).toFixed(2);
+
+console.log("DNA SEQUENCE X :", dna1);
+console.log("DNA SEQUENCE Y :", dna2);
+
+console.log("\nLongest Common Sub-sequence:", result);
+console.log("Length of LCS:", lcsLength);
+
+console.log("\nSimilarity in Percentage:", PercentageOfsimilarity + "%");
+
+console.log("\nTime Complexity | O(m×n)");
+console.log("Space Complexity |  O(m×n)\n");
+
+}
