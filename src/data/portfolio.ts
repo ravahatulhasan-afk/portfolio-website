@@ -69,7 +69,7 @@ export const PROFILE = {
   linkedinHandle: 'linkedin.com/in/ravaha-tul-hasan-66a3b5424',
   githubUrl: 'https://github.com/ravahatulhasan-afk',
   githubHandle: 'github.com/ravahatulhasan-afk',
-  cvUrl: './assets/aistudio/RAVAHA-TUL-HASAN_CV__1__6a1b570e.pdf',
+  cvUrl: './assets/aistudio/Ravaha_Tul_Hasan_Resume.pdf',
   languages: ['English', 'Urdu'],
   skillHeadline: 'Database Systems, Networking, Cybersecurity & Software Engineering',
   summary:
