@@ -69,7 +69,7 @@ export const PROFILE = {
   linkedinHandle: 'linkedin.com/in/ravaha-tul-hasan-66a3b5424',
   githubUrl: 'https://github.com/ravahatulhasan-afk',
   githubHandle: 'github.com/ravahatulhasan-afk',
-  cvUrl: '/assets/aistudio/RAVAHA-TUL-HASAN_CV__1__6a1b570e.pdf',
+  cvUrl: './assets/aistudio/RAVAHA-TUL-HASAN_CV__1__6a1b570e.pdf',
   languages: ['English', 'Urdu'],
   skillHeadline: 'Database Systems, Networking, Cybersecurity & Software Engineering',
   summary:
@@ -410,7 +410,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     skillsApplied: ['Risk Management', 'Security Frameworks', 'Security Controls'],
     summary:
       'Authorized by Google through Coursera, covering security domains, risk identification, security frameworks and controls, and practical threat mitigation.',
-    pdfUrl: '/assets/aistudio/cyber-sec_risks_ravaha_tul_hasan_b34534c4.pdf',
+    pdfUrl: './assets/aistudio/cyber-sec_risks_ravaha_tul_hasan_b34534c4.pdf',
     verifyUrl: 'https://coursera.org/verify/MQDNIVE8NRMY',
   },
   {
@@ -424,7 +424,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     skillsApplied: ['SDLC', 'Software Architecture', 'Engineering Practices'],
     summary:
       'Authorized by IBM through Coursera, covering the software development lifecycle, application architecture, development tooling, and structured engineering practices.',
-    pdfUrl: '/assets/aistudio/Ravaha_tul_hasan_SoftE_e5670bc5.pdf',
+    pdfUrl: './assets/aistudio/Ravaha_tul_hasan_SoftE_e5670bc5.pdf',
     verifyUrl: 'https://coursera.org/verify/NDXKDK14437D',
   },
   {
@@ -439,7 +439,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     summary:
       'Completed through Cisco Networking Academy and NDG, covering Linux command-line navigation, user and file permissions, process management, and open-source fundamentals.',
     pdfUrl:
-      '/assets/aistudio/Linux_Essentials_certificate_ravahatulhasan-gmail-com_d5307786-330d-4b4e-b2ee-5e66e9e7a11d_b684e32c.pdf',
+      './assets/aistudio/Linux_Essentials_certificate_ravahatulhasan-gmail-com_d5307786-330d-4b4e-b2ee-5e66e9e7a11d_b684e32c.pdf',
   },
   {
     id: 'cybersecurity-fundamentals',
@@ -452,7 +452,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     skillsApplied: ['Cybersecurity', 'Information Security', 'Threat Awareness'],
     summary:
       'Foundational cybersecurity certification exploring threat vectors, defense-in-depth models, confidentiality/integrity/availability, and defensive security fundamentals.',
-    pdfUrl: '/assets/aistudio/cyber-sec_certificate_ravaha-tul-hasan_fcc28df1.pdf',
+    pdfUrl: './assets/aistudio/cyber-sec_certificate_ravaha-tul-hasan_fcc28df1.pdf',
     verifyUrl: 'https://coursera.org/verify/2XT4OGF2DSEV',
   },
   {
@@ -467,7 +467,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     summary:
       'Completed through Cisco Networking Academy (NANOTECHX), focusing on industrial network protocols, resilient topology design, and security best practices for operational environments.',
     pdfUrl:
-      '/assets/aistudio/Industrial_Networking_Essentials_certificate_ravahatulhasan-gmail-com_9234f2c4-72a8-47ec-8007-7b4bccd6d44b_cfaf41df.pdf',
+      './assets/aistudio/Industrial_Networking_Essentials_certificate_ravahatulhasan-gmail-com_9234f2c4-72a8-47ec-8007-7b4bccd6d44b_cfaf41df.pdf',
   },
   {
     id: 'networking-essentials',
@@ -481,7 +481,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     summary:
       'Completed through Cisco Networking Academy (NANOTECHX), covering core IPv4/IPv6 addressing, Ethernet switching, routing principles, wireless basics, and network troubleshooting.',
     pdfUrl:
-      '/assets/aistudio/Network_Technician_Career_Path_certificate_ravahatulhasan-gmail-com_369dc774-1762-4e77-8179-86f575fa2524_6889e3b5.pdf',
+      './assets/aistudio/Network_Technician_Career_Path_certificate_ravahatulhasan-gmail-com_369dc774-1762-4e77-8179-86f575fa2524_6889e3b5.pdf',
   },
   {
     id: 'cs403-dbms',
@@ -494,7 +494,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     skillsApplied: ['DBMS', 'Database Design', 'Query Optimization', 'SQL'],
     summary:
       'Completed 29-hour accredited database systems course offered by Saylor.org University with a 92.00% grade, covering conceptual modeling, normalization, SQL, indexing, and query optimization.',
-    pdfUrl: '/assets/aistudio/Database_management_9722a409.pdf',
+    pdfUrl: './assets/aistudio/Database_management_9722a409.pdf',
   },
 ];
 
